@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patna Gharana Tiffins | Ghar Jaisa Khana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <h1 class="logo">🍱 Patna Gharana Tiffins</h1>
+      <nav>
+        <a href="#menu">Weekly Menu</a>
+        <a href="#plans">Plans</a>
+        <a href="#order" class="btn-nav">Order Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Cutoff Time Alert Banner -->
+  <div class="cutoff-banner">
+    ⏰ <strong>Order Cutoff:</strong> Lunch ke liye <strong>10:30 AM</strong> se pehle aur Dinner ke liye <strong>6:30 PM</strong> se pehle order karein.
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h2>Patna mein Suddh, Ghar Jaisa Tiffin</h2>
+      <p>Students aur office workers ke liye garma-garam, hygienic lunch aur dinner boxes — seedha aapke doorstep par.</p>
+      <a href="#order" class="btn-primary">Aaj Ka Tiffin Book Karein</a>
+    </div>
+  </section>
+
+  <!-- Pricing Plans -->
+  <section id="plans" class="section">
+    <div class="container">
+      <h2 class="section-title">Hamare Tiffin Plans</h2>
+      <div class="grid-2">
+        <div class="card plan-card">
+          <h3>Standard Veg Thali</h3>
+          <p class="price">₹70 <span>/ meal</span></p>
+          <ul>
+            <li>4 Tawa Roti (Ghee ke saath)</li>
+            <li>1 Seasonal Sabzi</li>
+            <li>Dal Fry & Steamed Rice</li>
+            <li>Salad & Achar</li>
+          </ul>
+        </div>
+        <div class="card plan-card highlight">
+          <span class="badge">Most Popular</span>
+          <h3>Special Executive Thali</h3>
+          <p class="price">₹100 <span>/ meal</span></p>
+          <ul>
+            <li>4 Butter Roti + Jeera Rice</li>
+            <li>Paneer / Special Sabzi + Dry Sabzi</li>
+            <li>Dal Tadka, Raita & Papad</li>
+            <li>1 Sweet (Gulab Jamun / Kheer)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Weekly Menu Table -->
+  <section id="menu" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Is Hafte Ka Menu (Mon – Sat)</h2>
+      <div class="table-responsive">
+        <table class="menu-table">
+          <thead>
+            <tr>
+              <th>Din (Day)</th>
+              <th>Lunch Menu (12:30 PM)</th>
+              <th>Dinner Menu (8:00 PM)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Monday</strong></td>
+              <td>Aloo Gobhi, Arhar Dal, Chawal, 4 Roti</td>
+              <td>Mix Veg, Chana Dal, 4 Roti, Kheer</td>
+            </tr>
+            <tr>
+              <td><strong>Tuesday</strong></td>
+              <td>Rajma Masala, Jeera Rice, 4 Roti, Raita</td>
+              <td>Bhindi Fry, Dal Tadka, 4 Roti, Chawal</td>
+            </tr>
+            <tr>
+              <td><strong>Wednesday</strong></td>
+              <td>Matar Paneer, Dal Fry, Chawal, 4 Roti</td>
+              <td>Aloo Jeera, Moong Dal, 4 Roti, Salad</td>
+            </tr>
+            <tr>
+              <td><strong>Thursday</strong></td>
+              <td>Kadhi Pakora, Chawal, Aloo Bhujia, 4 Roti</td>
+              <td>Soyabean Masala, Dal Fry, 4 Roti</td>
+            </tr>
+            <tr>
+              <td><strong>Friday</strong></td>
+              <td>Chole Masala, Jeera Rice, 4 Roti, Salad</td>
+              <td>Paneer Bhurji, Dal Tadka, 4 Roti, Sewai</td>
+            </tr>
+            <tr>
+              <td><strong>Saturday</strong></td>
+              <td>Khichdi, Chokha, Papad, Dahi, Achar</td>
+              <td>Aloo Paratha (3 pcs), Chana Sabzi, Chutney</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Form Section -->
+  <section id="order" class="section">
+    <div class="container">
+      <h2 class="section-title">Apna Order Place Karein</h2>
+      <form id="orderForm" class="order-form">
+        
+        <div class="form-group">
+          <label for="customerName">Poora Naam *</label>
+          <input type="text" id="customerName" name="customerName" placeholder="Jaise: Rahul Kumar" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Mobile Number (WhatsApp) *</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number daalein" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="deliveryDate">Delivery Date *</label>
+            <input type="date" id="deliveryDate" name="deliveryDate" required>
+          </div>
+
+          <div class="form-group">
+            <label for="mealSlot">Meal Time *</label>
+            <select id="mealSlot" name="mealSlot" required>
+              <option value="Lunch">Lunch (12:30 PM - 1:30 PM)</option>
+              <option value="Dinner">Dinner (8:00 PM - 9:00 PM)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="planType">Thali Chunein *</label>
+            <select id="planType" name="planType" required>
+              <option value="70">Standard Veg Thali (₹70)</option>
+              <option value="100">Special Executive Thali (₹100)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="quantity">Quantity (Boxes) *</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="20" value="1" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="area">Patna Locality / Area *</label>
+          <select id="area" name="area" required>
+            <option value="">-- Apna Area Chunein --</option>
+            <option value="Boring Road">Boring Road / SK Puri</option>
+            <option value="Kankarbagh">Kankarbagh</option>
+            <option value="Rajendra Nagar">Rajendra Nagar</option>
+            <option value="Bailey Road">Bailey Road / Rukanpura</option>
+            <option value="Ashok Rajpath">Ashok Rajpath / Patna University</option>
+            <option value="Fraser Road">Fraser Road / Gandhi Maidan</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Full Address / Landmark *</label>
+          <textarea id="address" name="address" rows="2" placeholder="Hostel naam, Flat no., ya landmark likhein" required></textarea>
+        </div>
+
+        <!-- Live Price Display (JavaScript se update hoga) -->
+        <div class="total-box">
+          Total Amount: <strong>₹<span id="totalAmount">70</span></strong>
+        </div>
+
+        <button type="submit" class="btn-primary btn-block">Order Confirm Karein</button>
+        <!-- Owner Kitchen Dashboard (Phase 2 Demo) -->
+<div class="owner-panel" style="max-width: 600px; margin: 2rem auto 0; padding: 1.5rem; background: #f8f9fa; border: 1px dashed #999; border-radius: 8px;">
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+    <h3>👨‍🍳 Owner Kitchen View (Saved Orders)</h3>
+    <button type="button" id="clearOrdersBtn" style="background: #dc3545; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer;">Clear All</button>
+  </div>
+  
+  <!-- Summary Metrics -->
+  <div id="kitchenSummary" style="background: #fff3cd; padding: 0.75rem; border-radius: 6px; margin-bottom: 1rem; font-weight: 600;">
+    Total Orders: 0 | Standard: 0 | Special: 0
+  </div>
+
+  <!-- Orders List -->
+  <ul id="ordersList" style="list-style: none; font-size: 0.9rem;"></ul>
+</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>📍 Kitchen: Boring Canal Road, Patna | 📞 Call/WhatsApp: +91 98765 43210</p>
+      <p>&copy; 2026 Patna Gharana Tiffins. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Phase 2 mein hum script.js add karenge -->
+  <script src="script.js"></script>
+</body>
+</html>

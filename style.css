@@ -1,0 +1,357 @@
+/* =========================================
+   1. CSS Variables & Base Reset
+   ========================================= */
+:root {
+  --primary: #d9531e;        /* Warm Terracotta / Tandoori Orange */
+  --primary-dark: #b53f10;
+  --secondary: #2e7d32;      /* Fresh Green for Veg indicator */
+  --bg-light: #fdf8f5;       /* Soft Cream background */
+  --text-dark: #222222;
+  --text-muted: #555555;
+  --white: #ffffff;
+  --border: #e0e0e0;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--white);
+}
+
+.container {
+  width: 92%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 2.5rem 0;
+}
+
+.bg-light {
+  background-color: var(--bg-light);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-dark);
+}
+
+/* =========================================
+   2. Navbar & Cutoff Banner
+   ========================================= */
+.navbar {
+  background-color: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 0.85rem 0;
+}
+
+.nav-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.logo {
+  font-size: 1.25rem;
+  color: var(--primary);
+}
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.95rem;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.navbar nav a.btn-nav {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+}
+
+.cutoff-banner {
+  background-color: #fff3cd;
+  color: #664d03;
+  text-align: center;
+  padding: 0.6rem 1rem;
+  font-size: 0.88rem;
+  border-bottom: 1px solid #ffecb5;
+}
+
+/* =========================================
+   3. Hero Section & Buttons
+   ========================================= */
+.hero {
+  background: linear-gradient(135deg, #fff5ef 0%, #ffe6d5 100%);
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.hero h2 {
+  font-size: 1.85rem;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+  color: var(--text-dark);
+}
+
+.hero p {
+  font-size: 1rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--primary);
+  color: var(--white);
+  text-decoration: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-block {
+  width: 100%;
+  display: block;
+  text-align: center;
+}
+
+/* =========================================
+   4. Pricing Cards (Mobile-First Single Column)
+   ========================================= */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  position: relative;
+}
+
+.plan-card.highlight {
+  border: 2px solid var(--primary);
+}
+
+.badge {
+  position: absolute;
+  top: -12px;
+  right: 16px;
+  background-color: var(--secondary);
+  color: var(--white);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.65rem;
+  border-radius: 12px;
+  text-transform: uppercase;
+}
+
+.plan-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.4rem;
+}
+
+.price {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.price span {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.plan-card ul {
+  list-style: none;
+}
+
+.plan-card ul li {
+  padding: 0.35rem 0;
+  border-bottom: 1px dashed #eee;
+  font-size: 0.95rem;
+}
+
+.plan-card ul li::before {
+  content: "✓ ";
+  color: var(--secondary);
+  font-weight: bold;
+}
+
+/* =========================================
+   5. Weekly Menu Table
+   ========================================= */
+.table-responsive {
+  overflow-x: auto;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px; /* Mobile par horizontal scroll allow karta hai */
+}
+
+.menu-table th,
+.menu-table td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.92rem;
+}
+
+.menu-table th {
+  background-color: var(--primary);
+  color: var(--white);
+  font-weight: 600;
+}
+
+.menu-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+/* =========================================
+   6. Order Form
+   ========================================= */
+.order-form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.35rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(217, 83, 30, 0.15);
+}
+
+.total-box {
+  background-color: var(--bg-light);
+  border: 1px solid #f0d5c8;
+  padding: 0.9rem;
+  border-radius: 6px;
+  text-align: right;
+  font-size: 1.15rem;
+  margin-bottom: 1.2rem;
+}
+
+/* =========================================
+   7. Footer
+   ========================================= */
+.footer {
+  background-color: #222222;
+  color: #cccccc;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.88rem;
+}
+
+.footer p + p {
+  margin-top: 0.4rem;
+}
+
+/* =========================================
+   8. Tablet & Desktop Breakpoints (min-width: 768px)
+   ========================================= */
+@media (min-width: 768px) {
+  .nav-content {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hero h2 {
+    font-size: 2.4rem;
+  }
+
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .order-form {
+    padding: 2rem;
+  }
+}
